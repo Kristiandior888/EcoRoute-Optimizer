@@ -2,7 +2,7 @@ import folium
 import math
 import requests
 
-from flask import Flask, render_template, request
+from flask import Flask, render_template, request, jsonify
 from static.python.main import geocode, recommend_speed, get_gas_prices
 from static.python.osrm import get_route_osrm
 from static.python.driver_schedule import plan_driver_schedule
